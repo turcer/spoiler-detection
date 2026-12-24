@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+catboost_info/
+
+data/*
+!data/README.md
+
+results/baseline_predictions.csv
