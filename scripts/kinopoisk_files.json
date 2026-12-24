@@ -1,0 +1,9 @@
+{
+  "assisted-test.parquet": "1ba21dc8f3f7b9f8527cc1d81323e6428cbc3656e0b967124fc6260e0897bc1f",
+  "assisted-train.parquet": "160709cf0e35ff8fdb0d28e9bea82cea0f50cef83219abc07a1068d54285a15a",
+  "assisted-valid.parquet": "6105b96d98a605e7dcaf4c25460528a91adfcc831df16cff1ac204d1e197516c",
+  "context.parquet": "cb46df8489f23b199cfb088cbda313d3ae61799b2958f17c154002c254a44e39",
+  "manual-dev.parquet": "b60c45d60ce921640df716855b0a5db0102d3064cd5f483773a2f79614e1db50",
+  "manual-targeted.parquet": "47b86978026031c384bfd86b3fc0548599e207040dc8f2946066485a005237a4",
+  "manual-test.parquet": "7b06c186706c11f7dfada46ed806614d3a061b9d7af5adee7df65418afccc8f1"
+}

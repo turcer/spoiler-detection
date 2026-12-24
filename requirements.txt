@@ -1,0 +1,5 @@
+-r requirements-kinopoisk.txt
+matplotlib==3.10.8
+transformers==5.5.0
+sentencepiece==0.2.1
+protobuf>=4
